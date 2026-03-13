@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Getting Started](Getting Started)
+* [Auth Step](Auth Step)
+* [Control Lawn Mower](Control Lawn Mower)
+* [Next steps](Next steps)
+* [Troubleshooting](Troubleshooting)
